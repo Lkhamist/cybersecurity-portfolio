@@ -1,3 +1,5 @@
+![Cybersecurity Portfolio Banner](./assets/google-sites-hero-banner.jpg)
+
 # Cybersecurity Professional Portfolio
 
 > **Goal:** Ethical Hacker & Security Practitioner (Target Certification & Capstone Milestone: **December 21, 2027**)  

@@ -1,3 +1,5 @@
+![Hands-On Labs Banner](../assets/google-sites-labs-banner.jpg)
+
 # pwn.college — Systems & Security Engineering Notes
 
 **Active Track:** Linux Luminarium → Computing 101 → Playing With Programs → Core Dojos (Intro to Cybersecurity, Program Security, System Security, Software Exploitation).
