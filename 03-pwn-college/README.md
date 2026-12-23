@@ -8,7 +8,7 @@
 
 | Stage | Dojo | Belt / Tier | Status | Key Conceptual Notes |
 | --- | --- | --- | --- | --- |
-| Prerequisite | Start Here & **Linux Luminarium** | Foundation | In Progress | *Shell, paths, pipes, permissions, processes* |
+| Prerequisite | Start Here & **Linux Luminarium** | Foundation | In Progress | [Linux Permissions, Edge-Case Paths & Shell Verification Guide](./linux-permissions-and-shell-safety.md) |
 | Prerequisite | Computing 101 | Foundation | Planned | *CPU, assembly, memory fundamentals* |
 | Prerequisite | Playing With Programs | Foundation | Planned | *Program I/O, execution, data formats* |
 | Core Dojo 1 | Intro to Cybersecurity | Orange Belt | Planned | *Web, crypto, reversing, binary basics* |

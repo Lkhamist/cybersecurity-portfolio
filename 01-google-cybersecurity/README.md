@@ -8,7 +8,7 @@ This directory contains sanitized, employer-facing deliverables produced while c
 | --- | --- | --- | --- |
 | Course 1–2 | Foundations & Risk Management | Security Frameworks & Risk Audit Summary | Planned |
 | Course 3 | Networks & Network Security | Network Architecture & Firewall Rules Walkthrough | In Progress |
-| Course 4 | Linux & SQL | Linux Permissions Hardening & Synthetic SQL Log Analysis | Next Up |
+| Course 4 | Linux & SQL | [Synthetic SQL Authentication Log Investigation](./synthetic-sql-security-log-analysis.md) | Published |
 | Course 5 | Assets, Threats & Vulnerabilities | Asset Inventory & Threat Model | Planned |
 | Course 6 | Detection & Response | Incident Response Timeline & SIEM Triage Playbook | Planned |
 | Course 7 | Python Automation | Automated Security Log Parser (linked in `../05-projects-and-tools/`) | Planned |

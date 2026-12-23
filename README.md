@@ -35,14 +35,12 @@ This repository houses my **sanitized, reproducible cybersecurity work samples, 
 
 ## Featured Artifacts
 
-*(Update this table with your top 3–5 strongest pieces as you ship them!)*
-
 | Artifact | Domain | Skills Demonstrated | Link |
 | --- | --- | --- | --- |
-| *Coming Soon: Linux Permissions & Shell Security Guide* | Linux / Systems | File permissions, streams, quoting, verification | `03-pwn-college/` |
-| *Coming Soon: Synthetic SQL Security Log Analysis* | Detection / SQL | Querying auth logs, anomaly triage, verification | `01-google-cybersecurity/` |
-| *Coming Soon: Python Log Parser & Alerting Utility* | Automation | Python, edge-case handling, unit verification | `05-projects-and-tools/` |
-| *Coming Soon: Authorized Lab Penetration Test Report* | Ethical Hacking | Scoping, recon, exploitation, remediation, retest | `04-cisco-ethical-hacker/` |
+| **Linux Permissions, Edge-Case Paths & Shell Verification Guide** | Linux / pwn.college | POSIX modes, SUID awareness, `--` quoting, `stat`/`cmp`/`sha256sum` verification | [View Writeup](./03-pwn-college/linux-permissions-and-shell-safety.md) |
+| **Synthetic SQL Authentication Log Investigation** | Detection / Google Course 4 | SQL joins, brute-force correlation, inactive-account detection, hand-tally verification | [View Writeup](./01-google-cybersecurity/synthetic-sql-security-log-analysis.md) |
+| *In Progress: Python Security Log Parser & Alerting Utility* | Automation | Python, malformed/empty input handling, unit verification | [05-projects-and-tools](./05-projects-and-tools/README.md) |
+| *Planned: Authorized Lab Penetration Test Capstone Report* | Ethical Hacking | Scoping, recon, exploitation, remediation, retest (Dec 2027) | [04-cisco-ethical-hacker](./04-cisco-ethical-hacker/README.md) |
 
 ---
 
