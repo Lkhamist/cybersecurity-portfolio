@@ -9,6 +9,12 @@ Verified via the [Official Cisco NetAcad Learning Transcript (PDF)](../06-creden
 - **Getting Started with Cisco Packet Tracer** — Completed `14 Nov 2023` (Badge Issued)
 - Foundational NetAcad enrollments: *Computer Hardware Basics*, *Networking Basics*, *Operating Systems Basics*, and *Introduction to IoT and Digital Transformation*.
 
+## Targeted Pre-Ethical Hacker Bridge (Cisco Junior Cybersecurity Analyst Modules)
+
+To build deeper Packet Tracer networking and defensive security fluency before starting the offensive modules:
+- **Networking Basics** *(Active)* — IPv4/IPv6 addressing, routing protocols, and Packet Tracer labs
+- **Network Defense** *(Planned alongside Security+)* — Firewalls, ACLs, network hardening, and alert triage
+
 ## Ethical Hacker Track Focus Areas
 
 - **Planning & Scoping:** Written authorization, Rules of Engagement (RoE), target boundaries, and risk controls.

@@ -18,10 +18,12 @@ Public verification links and official records for **Iman Gibbons** (`Lkhamist`)
 | Credential | Issuer / Institution | Status | Target Window | Verification Link |
 | --- | --- | --- | --- | --- |
 | **Google Cybersecurity Professional Certificate** | Google / Coursera & Bermuda College | In Progress (Courses 3–4) | Target: May 2027 | *Pending completion* |
+| **Cisco NetAcad: Networking Basics & Network Defense** | Cisco Networking Academy (Targeted Bridge) | Active (Enrolled) | Target: May – Jul 2027 | *Pending course badges* |
 | **CompTIA Security+ (SY0-701)** | CompTIA | Foundation Mapping | Target: July 2027 | *Pending exam* |
 | **Cisco Ethical Hacker (NetAcad Digital Badge)** | Cisco Networking Academy | Queued (Post-Security+) | Target: Oct 2027 | *Pending completion* |
 | **Cisco Certificate in Ethical Hacking (CTF)** | Cisco U. | Queued (Post-Security+) | Target: Oct 2027 | *Pending CTF* |
 | **pwn.college Belt Progression** | ASU / pwn.college | Active (Linux Luminarium → Core Dojos) | Ongoing 2027 | `[Add pwn.college profile URL]` |
+| **2028+ Offensive Horizon (PNPT / eJPT → OSCP)** | TCM Security / INE / OffSec + PortSwigger | Post-2027 Roadmap | 2028+ | *Post-capstone phase* |
 
 ---
 
