@@ -1,0 +1,53 @@
+# Cybersecurity Professional Portfolio
+
+> **Goal:** Ethical Hacker & Security Practitioner (Target Certification & Capstone Milestone: **December 21, 2027**)  
+> **Portfolio Showcase Website:** `[Add your published Google Sites URL here]`  
+> **LinkedIn:** `[Add your LinkedIn URL]` | **pwn.college:** `[Add your pwn.college profile URL]`
+
+---
+
+## About This Portfolio
+
+This repository houses my **sanitized, reproducible cybersecurity work samples, lab writeups, security automation scripts, and authorized assessment reports**. Every technical artifact here is verified against independent evidence and follows strict ethical and legal boundaries.
+
+### Active Certification & Training Roadmap (2026–2027)
+
+| Track | Institution / Platform | Status | Target Window | Portfolio Section |
+| --- | --- | --- | --- | --- |
+| **Google Cybersecurity Professional Certificate** | Coursera & Bermuda College | In Progress (Courses 3–4) | May 2027 | [01-google-cybersecurity](./01-google-cybersecurity/README.md) |
+| **CompTIA Security+ (SY0-701)** | CompTIA | Foundation Mapping | July 2027 | [02-comptia-security-plus](./02-comptia-security-plus/README.md) |
+| **pwn.college (Linux Luminarium → Core Dojos)** | ASU / pwn.college | Active (Linux Luminarium) | Ongoing through Dec 2027+ | [03-pwn-college](./03-pwn-college/README.md) |
+| **Cisco Certificate in Ethical Hacking** | Cisco NetAcad & Cisco U. | Queued (Post-Security+) | Oct 2027 | [04-cisco-ethical-hacker](./04-cisco-ethical-hacker/README.md) |
+| **Authorized Pentest Capstone** | Self-Hosted Lab Assessment | Planned | Dec 21, 2027 | [05-projects-and-tools](./05-projects-and-tools/README.md) |
+
+---
+
+## Repository Structure
+
+- **[`01-google-cybersecurity/`](./01-google-cybersecurity/README.md)** — Network security, Linux & SQL log analysis, risk management, threat modeling, and incident response deliverables.
+- **[`02-comptia-security-plus/`](./02-comptia-security-plus/README.md)** — SY0-701 domain architecture diagrams, security control matrices, and mitigation playbooks.
+- **[`03-pwn-college/`](./03-pwn-college/README.md)** — Non-spoiler Linux, systems, and binary/web security conceptual notes and methodology guides.
+- **[`04-cisco-ethical-hacker/`](./04-cisco-ethical-hacker/README.md)** — Scoping/Rules of Engagement templates, recon methodologies, and authorized lab assessment writeups.
+- **[`05-projects-and-tools/`](./05-projects-and-tools/README.md)** — Original Bash and Python security automation scripts, plus the December 2027 Capstone Assessment.
+- **[`06-credentials/`](./06-credentials/README.md)** — Verified digital badges, completion certificates, and public verification links.
+
+---
+
+## Featured Artifacts
+
+*(Update this table with your top 3–5 strongest pieces as you ship them!)*
+
+| Artifact | Domain | Skills Demonstrated | Link |
+| --- | --- | --- | --- |
+| *Coming Soon: Linux Permissions & Shell Security Guide* | Linux / Systems | File permissions, streams, quoting, verification | `03-pwn-college/` |
+| *Coming Soon: Synthetic SQL Security Log Analysis* | Detection / SQL | Querying auth logs, anomaly triage, verification | `01-google-cybersecurity/` |
+| *Coming Soon: Python Log Parser & Alerting Utility* | Automation | Python, edge-case handling, unit verification | `05-projects-and-tools/` |
+| *Coming Soon: Authorized Lab Penetration Test Report* | Ethical Hacking | Scoping, recon, exploitation, remediation, retest | `04-cisco-ethical-hacker/` |
+
+---
+
+## Ethics, Scope & Academic Integrity
+
+- All offensive security testing documented in this portfolio is conducted **strictly within isolated local labs or explicitly authorized training ranges**.
+- Datasets used for log analysis, SQL, and incident response are **synthetic or fully sanitized**.
+- In respect of platform honor codes (including **pwn.college**), this repository **never publishes challenge flags or full spoiler walkthroughs**; all learning notes focus on underlying engineering concepts, defensive mitigations, and original tooling.

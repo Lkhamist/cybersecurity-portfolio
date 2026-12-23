@@ -1,0 +1,19 @@
+# Public GitHub Portfolio .gitignore
+# Never commit Obsidian config, drafts, credentials, or raw sensitive captures
+.obsidian/
+.trash/
+.DS_Store
+DRAFT-*.md
+*-private.md
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+*.kdbx
+*password*
+*secret*
+*credential*
+*.pcap
+*.pcapng
