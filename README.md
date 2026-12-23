@@ -1,7 +1,7 @@
 # Cybersecurity Professional Portfolio
 
 > **Goal:** Ethical Hacker & Security Practitioner (Target Certification & Capstone Milestone: **December 21, 2027**)  
-> **Portfolio Showcase Website:** `[Add your published Google Sites URL here]`  
+> **GitHub:** [github.com/Lkhamist](https://github.com/Lkhamist) | **Portfolio Website:** `[Add your published Google Sites URL here]`  
 > **LinkedIn:** `[Add your LinkedIn URL]` | **pwn.college:** `[Add your pwn.college profile URL]`
 
 ---
