@@ -2,7 +2,14 @@
 
 Methodology notes, scoping documents, and sanitized assessment writeups built through the **Cisco Networking Academy Ethical Hacker** curriculum and **Cisco U.** practical Capture the Flag (CTF) track.
 
-## Focus Areas
+## Completed Cisco Networking Academy Foundations
+
+Verified via the [Official Cisco NetAcad Learning Transcript (PDF)](../06-credentials/cisco-netacad-learning-transcript-2026-06.pdf):
+- **Introduction to Cybersecurity** — Completed `18 Nov 2023` (Badge Issued)
+- **Getting Started with Cisco Packet Tracer** — Completed `14 Nov 2023` (Badge Issued)
+- Foundational NetAcad enrollments: *Computer Hardware Basics*, *Networking Basics*, *Operating Systems Basics*, and *Introduction to IoT and Digital Transformation*.
+
+## Ethical Hacker Track Focus Areas
 
 - **Planning & Scoping:** Written authorization, Rules of Engagement (RoE), target boundaries, and risk controls.
 - **Reconnaissance & Vulnerability Assessment:** Structured enumeration and vulnerability verification.

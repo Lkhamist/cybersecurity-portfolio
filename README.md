@@ -1,10 +1,10 @@
 ![Cybersecurity Portfolio Banner](./assets/google-sites-hero-banner.jpg)
 
-# Cybersecurity Professional Portfolio
+# Cybersecurity Professional Portfolio — Iman Gibbons
 
 > **Goal:** Ethical Hacker & Security Practitioner (Target Certification & Capstone Milestone: **December 21, 2027**)  
-> **GitHub:** [github.com/Lkhamist](https://github.com/Lkhamist) | **Portfolio Website:** `[Add your published Google Sites URL here]`  
-> **LinkedIn:** `[Add your LinkedIn URL]` | **pwn.college:** `[Add your pwn.college profile URL]`
+> **GitHub:** [github.com/Lkhamist](https://github.com/Lkhamist) | **Portfolio Website:** [sites.google.com/dcyfa.com/lkhamist-cybersecurity](https://sites.google.com/dcyfa.com/lkhamist-cybersecurity)  
+> **Earned Cisco Badges:** *Introduction to Cybersecurity* & *Getting Started with Cisco Packet Tracer* ([View Official Cisco NetAcad Transcript](./06-credentials/cisco-netacad-learning-transcript-2026-06.pdf))
 
 ---
 
